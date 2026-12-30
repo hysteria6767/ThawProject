@@ -1,0 +1,19 @@
+name: ThawProject
+options:
+  bundleIdPrefix: com.thawproject
+  deploymentTarget:
+    iOS: "13.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_CFBundleDisplayName: ThawProject
+    INFOPLIST_KEY_UIBackgroundModes: audio
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+targets:
+  ThawProject:
+    type: application
+    platform: iOS
+    sources:
+      - path: ThawProject/Sources
+      - path: ThawProject/Assets.xcassets
